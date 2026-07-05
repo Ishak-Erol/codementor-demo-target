@@ -1,0 +1,27 @@
+name: ci
+
+on: [pull_request]
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install ruff mypy pytest pytest-json-report
+      - run: ruff check . --output-format=json > ruff.json
+        continue-on-error: true
+      - run: mypy . --show-error-codes > mypy.txt
+        continue-on-error: true
+      - run: pytest --json-report --json-report-file=pytest.json
+        continue-on-error: true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: codementor-analysis
+          path: |
+            ruff.json
+            mypy.txt
+            pytest.json
