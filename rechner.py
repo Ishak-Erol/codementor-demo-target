@@ -19,3 +19,7 @@ def clamp(value: float, low: float, high: float) -> float:
 def scale_percent(value: float) -> float:
     """Normalisiert einen Prozentwert auf den Bereich 0-100."""
     return clamp(value, 0.0, 100.0)
+
+
+def divide(a: float, b: float) -> float:
+    return a / b
