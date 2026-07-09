@@ -17,3 +17,15 @@ def test_clamp_haelt_wert_im_intervall() -> None:
 
 def test_scale_percent_begrenzt_auf_100() -> None:
     assert scale_percent(150.0) == 100.0
+
+
+def test_power() -> None:
+    from rechner import power
+
+    assert power(2.0, 3.0) == 8.0
+
+
+def test_power_mit_null_exponent() -> None:
+    from rechner import power
+
+    assert power(5.0, 0.0) == 1.0
