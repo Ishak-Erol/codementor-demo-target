@@ -13,6 +13,8 @@ Jeder PR ist ein Demo-Szenario für den `--mode github`-Pfad von CodeMentor.
 | #3 | `chore/statistik` | Unbenutzter Import, `== None`-Vergleich | Ruff-Findings |
 | #4 | `refactor/formel` | Unverständliche Namen | menschlicher Review-Kommentar |
 | #5 | `cleanup/remove-clamp` | Funktion entfernt, Aufrufer vergessen | pytest + Ruff + mypy; Showcase für CodeMentors Aufrufer-Suche |
+| #6 | `docs/kommentare` | Reine Kommentar-Politur (sauberer PR) | keins — Praise-Pfad: Würdigung statt erfundener Probleme |
+| #7 | `feature/power` | Saubere, getestete neue Funktion | keins — Ehrlichkeits-Modus: keine Evidenz, keine Erfindungen |
 
 ## CI
 
